@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Group related selectors inside a component rule using native CSS nesting."><title>44. CSS Nesting | CSS Learning Examples</title><style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #172033; background: #f4f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    header, main, footer { width: min(100% - 2rem, 58rem); margin-inline: auto; }
+    header { padding-block: 1.5rem; }
+    main { padding-bottom: 2rem; }
+    a { color: #1d4ed8; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .lesson-panel { margin-block: 1rem; padding: 1.25rem; border: 1px solid #d5deeb; border-radius: .8rem; background: white; }
+    .demo-stage { min-height: 5rem; padding: 1rem; border-radius: .6rem; background: #f8fafc; overflow-wrap: anywhere; }
+    pre { overflow-x: auto; padding: 1rem; border-radius: .6rem; background: #101827; color: #e2e8f0; }
+    code { font-family: ui-monospace, Consolas, monospace; }
+    button, input { font: inherit; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+    .nest-card { padding: 1rem; border: 1px solid #cbd5e1; border-radius: .75rem;
+  & h2 { color: #1d4ed8; }
+  &:hover { border-color: #1d4ed8; }
+}
+</style></head><body>
+<header><nav aria-label="Lesson navigation"><a href="../index.html">All CSS topics</a><a href="practice.html">Try the practice</a></nav><p>Lesson 44 of 54</p><h1>CSS Nesting</h1><p>Group related selectors inside a component rule using native CSS nesting.</p></header>
+<main><section class="lesson-panel"><h2>Concept</h2><p>Group related selectors inside a component rule using native CSS nesting. Inspect the example, then experiment with the values in your browser's developer tools.</p></section><section class="lesson-panel"><h2>CSS example</h2><pre><code>.nest-card { padding: 1rem; border: 1px solid #cbd5e1; border-radius: .75rem;
+  &amp; h2 { color: #1d4ed8; }
+  &amp;:hover { border-color: #1d4ed8; }
+}</code></pre></section><section class="lesson-panel"><h2>Live example</h2><div class="demo-stage"><article class="nest-card"><h2>Nested component styles</h2><p>Hover over this card.</p></article></div></section><section class="lesson-panel"><h2>Practice challenge</h2><p>Nest a heading and hover rule inside a component selector; compare the result with flat selectors.</p><a href="practice.html">Open this topic's practice page</a></section></main>
+<footer><p><a href="../index.html">Back to topic index</a></p></footer></body></html>
