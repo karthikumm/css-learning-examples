@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Abstract blue geometric illustration</title>
+  <rect width="640" height="400" fill="#dbeafe"/>
+  <circle cx="460" cy="120" r="95" fill="#93c5fd"/>
+  <path d="M0 320 180 150l145 145 100-95 215 200H0z" fill="#2563eb"/>
+</svg>

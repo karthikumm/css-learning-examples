@@ -1,0 +1,20 @@
+name: Lesson or exercise idea
+description: Suggest a CSS topic, example, or practice improvement.
+title: "[Idea]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to learn or improve?
+      description: Describe the topic or exercise and why it would help learners.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example or reference
+      description: Add a small example or link to an authoritative reference, if useful.
+    validations:
+      required: false

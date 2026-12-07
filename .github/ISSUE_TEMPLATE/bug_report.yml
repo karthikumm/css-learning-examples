@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a problem in a lesson, practice page, or project link.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Affected page or topic
+      placeholder: "e.g. 25-flexbox/lesson.html"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: "e.g. Chrome, Firefox, Safari"
+    validations:
+      required: false
